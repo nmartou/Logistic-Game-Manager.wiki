@@ -1,0 +1,1 @@
+It's a game where you are going to manage an company of transportation of goods in the world. You will evolve your company, vehicles and others to acces to the world business and become the best one.
